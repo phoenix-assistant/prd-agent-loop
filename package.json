@@ -1,0 +1,46 @@
+{
+  "name": "@phoenixaihub/prd-agent-loop",
+  "version": "0.1.0",
+  "description": "PRD→Agent autonomous spec runner — parse PRD docs into task graphs and execute via AI agents",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "prd-loop": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "start": "node dist/cli.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "prd",
+    "agent",
+    "ai",
+    "task-graph",
+    "autonomous",
+    "claude",
+    "openai",
+    "spec-runner"
+  ],
+  "author": "PhoenixAI Hub",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/phoenix-assistant/prd-agent-loop.git"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^5.4.0",
+    "vitest": "^3.1.0"
+  }
+}
